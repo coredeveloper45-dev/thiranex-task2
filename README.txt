@@ -11,7 +11,7 @@ FEATURES INCLUDED:
 - Flexbox for navigation, buttons, facts, footer and alignment
 - Mobile-first responsive styles with tablet/desktop adaptations
 - CSS custom properties for colors, spacing-related values, radii and transitions
-- Interactive light/dark theme toggle (preference saved in localStorage)
+- Interactive light/dark theme toggle
 - Responsive mobile navigation
 - Accessible skip link, focus-visible styles, labels and reduced-motion support
 - Project showcase, about, skills and contact sections
