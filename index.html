@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive personal portfolio showcasing projects, skills and contact information.">
+  <title>Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Santoshi home"><span class="brand-mark">A.</span><span>Santoshi</span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme"><span class="theme-icon" aria-hidden="true">☾</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+        <h1>Building creative<br><span class="gradient-text">digital solutions</span><br>that solve real problems.</h1>
+        <p class="hero-description">I'm Santoshi, a creative developer and digital designer building thoughtful, accessible experiences for the web.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>BASED IN INDIA</span><span class="meta-line"></span><span>WORKING WORLDWIDE</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract colorful geometric artwork">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-card art-card-top">CREATIVE<br>CODE <span>✳</span></div>
+        <div class="art-card art-card-bottom"><span>IDEAS INTO</span><strong>IMPACT.</strong></div>
+        <div class="art-label">EST. 2021&nbsp; / &nbsp;PORTFOLIO 2026</div>
+      </div>
+    </section>
+
+    <section class="intro-band">
+      <div class="container intro-inner"><span class="intro-number">01 / A LITTLE INTRO</span><p>Curiosity-led. Detail-obsessed. <em>Always creating.</em></p><span class="intro-star">✳</span></div>
+    </section>
+
+    <section class="section container about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>Good work starts<br>with <span class="gradient-text">good thinking.</span></h2></div>
+      <div class="about-content"><p class="lead">I am a Computer Science student interested in web development and building useful digital experiences.</p><p>I enjoy learning new technologies, solving practical problems and turning ideas into working web projects. Through academic and personal projects, I have explored frontend development, responsive design and full-stack web application development.</p>
+        <div class="about-facts"><div><strong>0</strong><span>Years of professional<br>experience</span></div><div><strong>5+</strong><span>Student projects<br>and experiments</span></div><div><strong>0</strong><span>Years in a<br>professional role</span></div></div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="work-heading"><div><p class="eyebrow">SELECTED PROJECTS · 205+—2026</p><h2>Things I've <span class="gradient-text">made.</span></h2></div><p>A collection of academic and personal projects built while learning and practising web development.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-featured"><a class="project-visual visual-one" href="#contact" aria-label="Discuss Internship and Hackathon Aggregator"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>CAREER CONNECT / OPPORTUNITIES</span></div><div class="mock-body"><div class="mock-sidebar"></div><div class="mock-chart"><span>DISCOVER OPPORTUNITIES</span><strong>Internships + Hackathons</strong><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><span class="visual-caption">WEB APPLICATION / STUDENT PROJECT</span></a><div class="project-info"><div><h3>Internship & Hackathon Aggregator</h3><p>A web application to explore internships and hackathons in one place.</p></div><span class="project-arrow">↗</span></div></article>
+          <article class="project-card"><a class="project-visual visual-two" href="#contact" aria-label="Discuss Fashion Website"><div class="forma-type">STYLE<span>.</span></div><div class="forma-shape"></div><span class="visual-caption">FASHION WEBSITE</span></a><div class="project-info"><div><h3>Fashion Website</h3><p>A fashion-focused website with a clean, attractive browsing experience.</p></div><span class="project-arrow">↗</span></div></article>
+          <article class="project-card"><a class="project-visual visual-three" href="#contact" aria-label="Discuss Ration Card Website"><div class="goodwell-label">RATION<br>CARD<span>WEB</span></div><div class="goodwell-circle"></div><span class="visual-caption">WEB PROJECT</span></a><div class="project-info"><div><h3>Ration Card Website</h3><p>A website concept focused on making ration-card information easier to access.</p></div><span class="project-arrow">↗</span></div></article>
+          <article class="project-card"><a class="project-visual visual-one" href="#contact" aria-label="Discuss FoodieHub"><div class="forma-type">Foodie<span>Hub.</span></div><div class="forma-shape"></div><span class="visual-caption">FOOD ORDERING WEB APP</span></a><div class="project-info"><div><h3>FoodieHub</h3><p>An online food website built with Node.js, Express and MongoDB.</p></div><span class="project-arrow">↗</span></div></article>
+          <article class="project-card"><a class="project-visual visual-two" href="#contact" aria-label="Discuss Medicine Reminder PWA"><div class="goodwell-label">MED<br>REMINDER<span>✳</span></div><div class="goodwell-circle"></div><span class="visual-caption">PROGRESSIVE WEB APP</span></a><div class="project-info"><div><h3>Medicine Reminder PWA</h3><p>An elderly-friendly reminder app with medicine schedules and status tracking.</p></div><span class="project-arrow">↗</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container skills-section" id="skills">
+      <div class="skills-intro"><p class="eyebrow">MY TOOLKIT</p><h2>Curious mind.<br><span class="gradient-text">Versatile skillset.</span></h2><p>I am developing my skills through hands-on projects and continuous practice.</p></div>
+      <div class="skills-list">
+        <div class="skill-row"><span>01</span><h3>Interface design</h3><p>Wireframing, prototyping, design systems</p><b>↗</b></div>
+        <div class="skill-row"><span>02</span><h3>Frontend development</h3><p>HTML, CSS, JavaScript, responsive UI</p><b>↗</b></div>
+        <div class="skill-row"><span>03</span><h3>Creative direction</h3><p>Visual identity, art direction, storytelling</p><b>↗</b></div>
+        <div class="skill-row"><span>04</span><h3>Product thinking</h3><p>Research, problem solving, collaboration</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="eyebrow">HAVE A GOOD ONE IN MIND?</p><h2>Let's make<br>something <span>matter.</span></h2><a class="button button-light" href="mailto:santoshi@gmail.com">santoshi@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-decoration">✳</div></div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">A.</span><span>Santoshi</span></a><p>Designed with intention. Built for the web.</p><div class="footer-links"><a href="#home">Back to top ↑</a><span>© 2026 Santoshi</span></div></footer>
+</body>
+</html>
